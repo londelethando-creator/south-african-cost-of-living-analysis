@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project analyses household income, expenditure patterns and affordability in South Africa using the Statistics South Africa Income and Expenditure Survey (IES) 2022/23.
+This project analyses household income, expenditure patterns and affordability in South Africa using the Statistics South Africa Income and Expenditure Survey (IES) 2022/23,
 
 The aim is to understand how households allocate their income, identify major expenditure categories and explore differences in affordability across income groups and provinces.
 
