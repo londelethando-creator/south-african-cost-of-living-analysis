@@ -105,3 +105,7 @@ GitHub: https://github.com/londelethando-creator
 ### Expenditure-to-Income Ratio by Income Quintile
 
 ![Expenditure-to-Income Ratio by Income Quintile](expenditure-to-income-by-quintile.png)
+
+### Household Income and Expenditure by Province
+
+![Household Income and Expenditure by Province](income-and-expenditure-by-province.png)
