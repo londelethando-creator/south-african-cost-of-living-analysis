@@ -96,3 +96,8 @@ This project was developed for educational and data science portfolio purposes.
 Aspiring Data Scientist | Data Science Student
 
 GitHub: https://github.com/londelethando-creator
+## Project Visualisations
+
+### Household Expenditure by Category
+
+![Household Expenditure by Category](household-expenditure-by-category.png)
