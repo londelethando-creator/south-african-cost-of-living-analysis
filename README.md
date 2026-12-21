@@ -101,3 +101,7 @@ GitHub: https://github.com/londelethando-creator
 ### Household Expenditure by Category
 
 ![Household Expenditure by Category](household-expenditure-by-category.png)
+
+### Expenditure-to-Income Ratio by Income Quintile
+
+![Expenditure-to-Income Ratio by Income Quintile](expenditure-to-income-by-quintile.png)
